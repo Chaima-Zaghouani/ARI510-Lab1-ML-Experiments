@@ -9,12 +9,13 @@ The report summarizes the complete machine learning experiment, including:
 - Introduction and hypothesis
 - Dataset and preprocessing
 - Experimental methodology
-- Hyperparameter selection
+- Hyperparameter selection and justification
 - Development-set results
 - Final test-set evaluation
 - Error analysis
 - Effect of training-set size
 - Discussion and conclusions
+- Generative AI use statement
 
 ## 📊 Results
 
@@ -24,4 +25,4 @@ The selected Random Forest model achieved a development-set F1-score of **0.8608
 
 ## 📁 Final Report
 
-The final PDF report will be available in this folder.
+The final PDF report is available in this folder.
