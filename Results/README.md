@@ -8,7 +8,7 @@ This figure compares the F1-score of the five machine learning classifiers and t
 
 ![Development-Set Model Comparison](development_model_f1_comparison.png)
 
-The Random Forest achieved the highest development-set F1-score of **0.8608**.
+Random Forest achieved the highest development-set F1-score of **0.8608**, followed closely by Gradient Boosting and k-NN.
 
 ## 📈 Effect of Training-Set Size
 
@@ -16,4 +16,6 @@ This figure shows the development and test F1-scores of the selected Random Fore
 
 ![Effect of Training-Set Size](training_size_learning_curve.png)
 
-The experiment used **10%, 25%, 50%, 75%, and 100%** of the training data. The results show that performance did not increase consistently as more training data was added.
+The experiment used **10%, 25%, 50%, 75%, and 100%** of the training data.
+
+The development F1-score was highest when **100%** of the training data was used, while the test F1-score was highest at **50%**. Performance did not increase consistently as more training data was added. Because each smaller training set was a single subset of the full training data, these results should not be interpreted as showing that using less training data is generally better.
