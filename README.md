@@ -18,8 +18,8 @@ The heart disease dataset used in this project contains 920 samples and includes
 
 The original target variable was converted into a binary target:
 
-- 0 = No heart disease
-- 1 = Heart disease
+- `0` = No heart disease
+- `1` = Heart disease
 
 The dataset used in the experiments is available here:
 
@@ -40,6 +40,8 @@ I also included two simple baselines:
 - Majority Class
 - Random Guessing
 
+Multiple hyperparameter configurations were tested for each classifier. In total, **64 model configurations** were evaluated using the development set.
+
 ## ✂️ Data Split
 
 The dataset was divided into:
@@ -48,7 +50,7 @@ The dataset was divided into:
 - 15% development data
 - 15% test data
 
-The training set was used to train the models. The development set was used to compare the different model settings. The test set was kept for the final evaluation.
+The training set was used to train the models. The development set was used to compare model configurations and select the best hyperparameters. The test set was reserved for the final evaluation of the selected model.
 
 ## 📏 Evaluation
 
@@ -80,23 +82,30 @@ The following figure compares the F1-score of the five classifiers and the two b
 
 ### 📈 Effect of Training-Set Size
 
-I also tested the selected Random Forest model using different amounts of training data.
+I also tested the selected Random Forest model using **10%, 25%, 50%, 75%, and 100%** of the training data.
 
 ![Effect of Training-Set Size](Results/training_size_learning_curve.png)
 
-The results show that increasing the amount of training data did not always increase the F1-score. The performance changed depending on the size and composition of the training subset.
+The development F1-score was highest when the full training set was used. Test performance did not increase consistently with training-set size. Because each smaller training set was a subset of the full training data, these results should not be interpreted as showing that less training data is generally better.
 
 ## 📁 Repository Structure
 
 - `Code/` - Google Colab notebook containing the experiments
 - `Dataset/` - CSV dataset used in the project
 - `Results/` - Figures generated from the experiments
+- `Report/` - Final written report
 
 ## 💻 Code
 
 The complete Google Colab notebook is available here:
 
 [View the notebook](Code/ARI510_Lab1_Heart_Disease.ipynb)
+
+## 📄 Report
+
+The complete written report, including the methodology, results, error analysis, discussion, and Generative AI use statement, is available here:
+
+[View the report](Report/Report.md)
 
 ## 🛠️ Tools
 
