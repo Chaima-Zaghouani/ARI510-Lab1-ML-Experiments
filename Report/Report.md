@@ -117,6 +117,8 @@ The search included:
 
 In total, I evaluated 64 model configurations.
 
+I selected the hyperparameters to test different levels of model complexity while keeping the search manageable. For Logistic Regression, I varied the regularization parameter `C` to compare different levels of regularization. For k-NN, I varied the number of neighbors and the weighting strategy to examine how neighborhood size and distance-based weighting affected the predictions. For SVM, I tested different values of `C` and linear and RBF kernels to compare linear and nonlinear decision boundaries. For Random Forest, I varied the number of trees, maximum tree depth, and minimum number of samples required to split a node. For Gradient Boosting, I varied the number of estimators, learning rate, and maximum tree depth to explore different combinations of learning rate and model complexity.
+
 Each configuration was trained using the training set and evaluated using the development set. Accuracy, precision, recall, and F1-score were recorded. F1-score was used as the main criterion for selecting the best configuration.
 
 After selecting the best configuration for each classifier, I compared the five best models on the development set. The model with the highest development F1-score was selected for the final test-set evaluation.
@@ -292,8 +294,9 @@ Finally, the training-size experiment showed that the relationship between the a
 
 I used ChatGPT as a support tool during this assignment.
 
-| Phase | Used AI? | How I Used AI | How I Checked the Output |
+| Phase | Used AI? | How (Mode + What I Asked) | How I Checked / Corrected / Overrode the Output |
 |---|---|---|---|
-| Coding | Yes | I used ChatGPT to help identify and correct errors in my Python code when I encountered problems. | I ran the corrected code in Google Colab and checked the outputs and results. |
-| Writing | Yes | I used ChatGPT to help correct grammar and improve the clarity of some sentences. | I reviewed the changes and made sure the final text matched what I did in the experiment. |
-| Experimental decisions and interpretation | No | — | — |
+| Planning & understanding | No | — | — |
+| Coding and debugging | Yes | **Advice / feedback:** I used ChatGPT to help identify and correct errors in my Python code when I encountered problems. | I ran the corrected code in Google Colab and checked the outputs and results. |
+| Analysis & interpretation | No | — | — |
+| Report writing, formatting, editing | Yes | **Advice / feedback:** I used ChatGPT to help correct grammar and improve the clarity of some sentences. | I reviewed the changes and made sure the final text matched what I did in the experiment. |
